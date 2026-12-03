@@ -9,15 +9,13 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 1 hr 18 mins        █████████████████████░░░░   83.60 % 
-Other                    15 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
+Other                    14 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Neovim                   1 hr 15 mins        ████████████████████░░░░░   80.47 % 
-OpenCode                 18 mins             █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Neovim                   14 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 33 mins        █████████████████████████   100.00 % 
+Linux                    14 mins             █████████████████████████   100.00 % 
 ```
 
 
