@@ -3,24 +3,24 @@
 ![](https://komarev.com/ghpvc/?username=gagahsyuja&color=orange)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C010%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C013%20hrs%2030%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 38 mins             █████████░░░░░░░░░░░░░░░░   34.17 % 
-Svelte                   32 mins             ███████░░░░░░░░░░░░░░░░░░   29.09 % 
-Rust                     19 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
-Bash                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
-HTML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+Markdown                 2 hrs 30 mins       ████████████░░░░░░░░░░░░░   46.80 % 
+Svelte                   1 hr 14 mins        ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
+JavaScript               38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+Rust                     31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+Bash                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
 
 🔥 Editors: 
-Neovim                   1 hr 39 mins        ██████████████████████░░░   89.34 % 
-OpenCode                 11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+Neovim                   4 hrs 15 mins       ████████████████████░░░░░   79.61 % 
+OpenCode                 1 hr 5 mins         █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
 
 💻 Operating System: 
-Linux                    1 hr 51 mins        █████████████████████████   100.00 % 
+Linux                    5 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 
