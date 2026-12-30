@@ -5,6 +5,20 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C044%20hrs%2014%20mins-blue?style=flat)
 
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Other                    45 mins             █████████████████████████   100.00 % 
+
+🔥 Editors: 
+Neovim                   42 mins             ███████████████████████░░   93.63 % 
+OpenCode                 2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+
+💻 Operating System: 
+Linux                    45 mins             █████████████████████████   100.00 % 
+```
+
 
 <!--END_SECTION:waka-->
 
