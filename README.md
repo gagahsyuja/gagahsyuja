@@ -9,14 +9,13 @@
 
 ```text
 💬 Programming Languages: 
-Other                    45 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Neovim                   42 mins             ███████████████████████░░   93.63 % 
-OpenCode                 2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    45 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
